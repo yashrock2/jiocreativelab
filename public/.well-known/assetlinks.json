@@ -1,0 +1,14 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "app.app.vercel.jiocreativelab.twa",
+      "sha256_cert_fingerprints": [
+        "9A:12:BC:6B:59:77:9F:60:70:18:EB:F9:90:C8:18:81:09:0A:7F:ED:6A:20:8C:1F:04:C2:B5:E2:2E:EB:3A:80"
+      ]
+    }
+  }
+]
